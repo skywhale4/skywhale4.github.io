@@ -151,10 +151,10 @@ FP4 存也不等于 FP4 算。DeepSeek-V4.1-Flash 的 main KV Cache 用 FP4 存�
 
 ### 参考材料
 
-- [Jacob 等：纯整数推理与模拟量化训练](https://zhuanlan.zhihu.com/p/Integer-Only-Inference/Integer-Only-Inference-%E4%B8%AD%E8%8B%B1%E6%96%87%E5%AF%B9%E7%85%A7.md) · [原论文](https://arxiv.org/abs/1712.05877)
-- [LLM.int8()：向量级量化与混合精度分解](https://zhuanlan.zhihu.com/p/LLM-int8/LLM-int8-%E4%B8%AD%E8%8B%B1%E6%96%87%E5%AF%B9%E7%85%A7.md) · [原论文](https://arxiv.org/abs/2208.07339)
-- [SmoothQuant：等价缩放](https://zhuanlan.zhihu.com/p/SmoothQuant/SmoothQuant-%E4%B8%AD%E8%8B%B1%E6%96%87%E5%AF%B9%E7%85%A7.md) · [原论文](https://arxiv.org/abs/2211.10438)
-- [GPTQ：层输出重建](https://zhuanlan.zhihu.com/p/GPTQ/GPTQ-%E4%B8%AD%E8%8B%B1%E6%96%87%E5%AF%B9%E7%85%A7.md) · [原论文](https://arxiv.org/abs/2210.17323)
-- [QuaRot：旋转后的低位推理](https://zhuanlan.zhihu.com/p/QuaRot/QuaRot-%E4%B8%AD%E8%8B%B1%E6%96%87%E5%AF%B9%E7%85%A7.md) · [原论文](https://arxiv.org/abs/2404.00456)
-- [NVFP4 预训练：格式与训练方法](https://zhuanlan.zhihu.com/p/NVFP4-Pretraining/NVFP4-Pretraining-%E4%B8%AD%E8%8B%B1%E6%96%87%E5%AF%B9%E7%85%A7.md) · [原论文](https://arxiv.org/abs/2509.25149)
-- [DeepSeek-V4.1-Flash：第 2.4.4 节 FP4 main KV Cache](https://zhuanlan.zhihu.com/LLM/DeepSeek-V4.1-Flash/DeepSeek-V4.1-Flash-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.md) · [原论文](https://arxiv.org/abs/2609.19969)
+- [Jacob 等：纯整数推理与模拟量化训练](https://arxiv.org/abs/1712.05877)
+- [LLM.int8()：向量级量化与混合精度分解](https://arxiv.org/abs/2208.07339)
+- [SmoothQuant：等价缩放](https://arxiv.org/abs/2211.10438)
+- [GPTQ：层输出重建](https://arxiv.org/abs/2210.17323)
+- [QuaRot：旋转后的低位推理](https://arxiv.org/abs/2404.00456)
+- [NVFP4 预训练：格式与训练方法](https://arxiv.org/abs/2509.25149)
+- [DeepSeek-V4.1-Flash：第 2.4.4 节 FP4 main KV Cache](https://arxiv.org/abs/2609.19969)
