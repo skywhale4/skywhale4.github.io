@@ -1,7 +1,22 @@
+/* ── 响应式宽屏布局（适配笔记本 / 21:9 带鱼屏 / 4K） ── */
+:root {
+  --vp-layout-max-width: min(1800px, 94vw);
+}
+
+/* 文章页正文放宽：宽表格、CUDA 代码块、大图不再憋屈，同时保持可读行长 */
+.VPDoc .content-container {
+  max-width: min(1040px, 100%) !important;
+}
+
+.VPDoc.has-aside .content-container {
+  max-width: min(1040px, 100%) !important;
+}
+
+/* 首页自适应容器 */
 .home-wrap {
-  max-width: 780px;
+  width: min(1360px, 86vw);
   margin: 0 auto;
-  padding: 56px 24px 96px;
+  padding: clamp(36px, 5vh, 72px) 0 96px;
 }
 
 .home-header {
@@ -9,7 +24,7 @@
 }
 
 .home-title {
-  font-size: 32px;
+  font-size: clamp(28px, 2.4vw, 38px);
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.25;
@@ -49,7 +64,7 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 24px;
-  padding: 16px 6px;
+  padding: 18px 10px;
   text-decoration: none;
   color: var(--vp-c-text-1);
   transition: color 0.15s ease, background-color 0.15s ease;
@@ -62,7 +77,7 @@
 }
 
 .post-title {
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 500;
   line-height: 1.5;
 }
@@ -70,12 +85,13 @@
 .post-date {
   flex-shrink: 0;
   font-family: var(--vp-font-family-mono);
-  font-size: 13px;
+  font-size: 14px;
   color: var(--vp-c-text-3);
 }
 
 @media (max-width: 640px) {
   .home-wrap {
+    width: auto;
     padding: 36px 20px 72px;
   }
 
