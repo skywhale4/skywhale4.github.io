@@ -101,3 +101,34 @@
     padding: 14px 4px;
   }
 }
+
+/* ── 图片自适应浅色 / 暗黑背景 ── */
+.vp-doc img {
+  border-radius: 6px;
+  transition: filter 0.2s ease;
+}
+
+/* 白底/浅底图 & 透明底深色线条图：暗黑模式下反色并保持彩色色相 */
+html.dark .vp-doc img[data-img-tone="light-bg"],
+html.dark .vp-doc img[data-img-tone="light-diagram"] {
+  filter: invert(0.91) hue-rotate(180deg);
+}
+
+/* 透明底浅色线条图：浅色模式下反色可见 */
+html:not(.dark) .vp-doc img[data-img-tone="dark-diagram"] {
+  filter: invert(0.91) hue-rotate(180deg);
+}
+
+/* 深底图在浅色模式下加细微边框区分边界 */
+html:not(.dark) .vp-doc img[data-img-tone="dark-bg"] {
+  border: 1px solid var(--vp-c-divider);
+}
+
+/* 照片/复杂背景图：暗黑模式下轻微降亮护眼，悬停恢复原色 */
+html.dark .vp-doc img[data-img-tone="photo"] {
+  filter: brightness(0.9);
+}
+
+html.dark .vp-doc img[data-img-tone="photo"]:hover {
+  filter: brightness(1);
+}
