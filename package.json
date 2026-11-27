@@ -8,7 +8,10 @@
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
+    "@types/pngjs": "^6.0.5",
+    "jpeg-js": "^0.4.4",
     "markdown-it-mathjax3": "^4.3.2",
+    "pngjs": "^7.0.0",
     "vitepress": "^1.6.3"
   }
 }

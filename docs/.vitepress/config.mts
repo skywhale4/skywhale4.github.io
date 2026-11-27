@@ -1,4 +1,9 @@
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitepress'
+import { detectLocalImageTone } from './imageTone'
+
+const PUBLIC_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../public')
 
 export default defineConfig({
   lang: 'zh-CN',
@@ -9,6 +14,20 @@ export default defineConfig({
     math: true,
     languageAlias: {
       cuda: 'cpp',
+    },
+    config(md) {
+      const defaultImage = md.renderer.rules.image
+      md.renderer.rules.image = (tokens, idx, options, env, self) => {
+        const token = tokens[idx]
+        const src = token.attrGet('src') || ''
+        const tone = detectLocalImageTone(PUBLIC_DIR, src)
+        if (tone) {
+          token.attrSet('data-img-tone', tone)
+        }
+        return defaultImage
+          ? defaultImage(tokens, idx, options, env, self)
+          : self.renderToken(tokens, idx, options)
+      }
     },
   },
   themeConfig: {

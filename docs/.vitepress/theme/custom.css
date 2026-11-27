@@ -105,7 +105,11 @@
 /* ── 图片自适应浅色 / 暗黑背景 ── */
 .vp-doc img {
   border-radius: 6px;
-  transition: filter 0.2s ease;
+}
+
+/* 极少数未在构建期标注的外链图：暗黑模式下等待 JS 分类前先隐藏，防止白闪 */
+html.dark .vp-doc img:not([data-img-tone]) {
+  opacity: 0;
 }
 
 /* 白底/浅底图 & 透明底深色线条图：暗黑模式下反色并保持彩色色相 */
@@ -127,6 +131,7 @@ html:not(.dark) .vp-doc img[data-img-tone="dark-bg"] {
 /* 照片/复杂背景图：暗黑模式下轻微降亮护眼，悬停恢复原色 */
 html.dark .vp-doc img[data-img-tone="photo"] {
   filter: brightness(0.9);
+  transition: filter 0.15s ease;
 }
 
 html.dark .vp-doc img[data-img-tone="photo"]:hover {
