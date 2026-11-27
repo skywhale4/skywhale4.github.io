@@ -6,7 +6,6 @@ title: Skywhale
 <div class="home-wrap">
   <header class="home-header">
     <h1 class="home-title">Skywhale</h1>
-    <p class="home-desc">AI Infra、编译器与底层系统学习笔记。</p>
   </header>
 
   <section>

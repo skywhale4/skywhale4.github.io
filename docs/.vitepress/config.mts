@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   lang: 'zh-CN',
   title: 'Skywhale',
-  description: 'AI Infra, Compilers & Systems Notes',
+  description: 'Skywhale',
   cleanUrls: true,
   markdown: {
     math: true,
